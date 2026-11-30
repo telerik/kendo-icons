@@ -3,6 +3,15 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [5.6.0-dev.0](https://github.com/telerik/kendo-icons/compare/v5.5.0...v5.6.0-dev.0) (2026-11-30)
+
+### Features
+
+* generate icons metadata ([c0eec5e](https://github.com/telerik/kendo-icons/commit/c0eec5e16a65b3af4c78349d4fea4f7fd07b6177))
+* generate icons metadata ([b2799ee](https://github.com/telerik/kendo-icons/commit/b2799eea2adff025123296eb6360cdf22ffbb08f))
+* generate icons metadata ([c71688a](https://github.com/telerik/kendo-icons/commit/c71688a5b3dcbcfbd73354bd66502aaec596b6ce))
+
+
 # [5.5.0](https://github.com/telerik/kendo-icons/compare/v5.5.0-dev.0...v5.5.0) (2026-09-29)
 
 **Note:** Version bump only for package @progress/kendo-font-icons
