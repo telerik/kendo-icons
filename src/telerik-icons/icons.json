@@ -4307,6 +4307,142 @@
         "id": 859
     },
     {
+        "name": "corners-in-outline",
+        "ligatures": [],
+        "aliases": [],
+        "categories": [
+            "navigation"
+        ],
+        "unicode": "e194",
+        "id": 860,
+        "tags": [
+            "collapse",
+            "exit-fullscreen",
+            "minimize",
+            "shrink"
+        ]
+    },
+    {
+        "name": "corners-in-solid",
+        "ligatures": [],
+        "aliases": [],
+        "categories": [
+            "navigation"
+        ],
+        "unicode": "e195",
+        "id": 861,
+        "tags": [
+            "collapse",
+            "exit-fullscreen",
+            "minimize",
+            "shrink"
+        ]
+    },
+    {
+        "name": "corners-out-outline",
+        "ligatures": [],
+        "aliases": [],
+        "categories": [
+            "navigation"
+        ],
+        "unicode": "e196",
+        "id": 862,
+        "tags": [
+            "expand",
+            "fullscreen",
+            "maximized"
+        ]
+    },
+    {
+        "name": "corners-out-solid",
+        "ligatures": [],
+        "aliases": [],
+        "categories": [
+            "navigation"
+        ],
+        "unicode": "e197",
+        "id": 863,
+        "tags": [
+            "expand",
+            "fullscreen",
+            "maximized"
+        ]
+    },
+    {
+        "name": "crosshair-outline",
+        "ligatures": [],
+        "aliases": [],
+        "categories": [
+            "misc"
+        ],
+        "unicode": "e198",
+        "id": 864,
+        "tags": [
+            "target",
+            "aim",
+            "crosshairs",
+            "reticle",
+            "scope",
+            "locate",
+            "focus"
+        ]
+    },
+    {
+        "name": "crosshair-solid",
+        "ligatures": [],
+        "aliases": [],
+        "categories": [
+            "misc"
+        ],
+        "unicode": "e199",
+        "id": 865,
+        "tags": [
+            "target",
+            "aim",
+            "crosshairs",
+            "reticle",
+            "scope",
+            "locate",
+            "focus"
+        ]
+    },
+    {
+        "name": "panorama-outline",
+        "ligatures": [],
+        "aliases": [],
+        "categories": [
+            "images"
+        ],
+        "unicode": "e19a",
+        "id": 866,
+        "tags": [
+            "panoramic",
+            "landscape",
+            "wide",
+            "photography",
+            "picture",
+            "photo"
+        ]
+    },
+    {
+        "name": "panorama-solid",
+        "ligatures": [],
+        "aliases": [],
+        "categories": [
+            "images"
+        ],
+        "unicode": "e19b",
+        "id": 867,
+        "tags": [
+            "panoramic",
+            "landscape",
+            "wide",
+            "photography",
+            "picture",
+            "photo"
+        ]
+    },
+    {
         "name": "play",
         "ligatures": [],
         "aliases": [],
