@@ -532,6 +532,14 @@ namespace Telerik.SvgIcons
         public static ISvgIcon SquaresOverlappingPlus => new SquaresOverlappingPlus();
         public static ISvgIcon SquaresPixelated => new SquaresPixelated();
         public static ISvgIcon SlidersHorizontal => new SlidersHorizontal();
+        public static ISvgIcon CornersInOutline => new CornersInOutline();
+        public static ISvgIcon CornersInSolid => new CornersInSolid();
+        public static ISvgIcon CornersOutOutline => new CornersOutOutline();
+        public static ISvgIcon CornersOutSolid => new CornersOutSolid();
+        public static ISvgIcon CrosshairOutline => new CrosshairOutline();
+        public static ISvgIcon CrosshairSolid => new CrosshairSolid();
+        public static ISvgIcon PanoramaOutline => new PanoramaOutline();
+        public static ISvgIcon PanoramaSolid => new PanoramaSolid();
         public static ISvgIcon Play => new Play();
         public static ISvgIcon Pause => new Pause();
         public static ISvgIcon Stop => new Stop();
@@ -1021,6 +1029,9 @@ namespace Telerik.SvgIcons
         public static ISvgIcon Bug => BugOutline;
         public static ISvgIcon Buildings => BuildingsOutline;
         public static ISvgIcon Clean => CleanOutline;
+        public static ISvgIcon CornersIn => CornersInOutline;
+        public static ISvgIcon CornersOut => CornersOutOutline;
+        public static ISvgIcon Crosshair => CrosshairOutline;
         public static ISvgIcon Dashboard => DashboardOutline;
         public static ISvgIcon Devices => DevicesOutline;
         public static ISvgIcon Discount => DiscountOutline;
@@ -1037,6 +1048,7 @@ namespace Telerik.SvgIcons
         public static ISvgIcon Mobile => MobileOutline;
         public static ISvgIcon NonStop => NonStopOutline;
         public static ISvgIcon Nurse => NurseOutline;
+        public static ISvgIcon Panorama => PanoramaOutline;
         public static ISvgIcon Patient => PatientOutline;
         public static ISvgIcon Pills => PillsOutline;
         public static ISvgIcon PinBottom => PinOutlineBottom;
