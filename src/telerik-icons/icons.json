@@ -11013,6 +11013,59 @@
         ]
     },
     {
+        "name": "corners-in",
+        "ligatures": [],
+        "aliases": [],
+        "categories": [
+            "navigation"
+        ],
+        "unicode": "e295",
+        "id": 1449,
+        "tags": [
+            "collapse",
+            "exit-fullscreen",
+            "minimize",
+            "shrink"
+        ]
+    },
+    {
+        "name": "panorama",
+        "ligatures": [],
+        "aliases": [],
+        "categories": [
+            "images"
+        ],
+        "unicode": "e296",
+        "id": 1450,
+        "tags": [
+            "panoramic",
+            "landscape",
+            "wide",
+            "photography",
+            "picture",
+            "photo"
+        ]
+    },
+    {
+        "name": "crosshair",
+        "ligatures": [],
+        "aliases": [],
+        "categories": [
+            "misc"
+        ],
+        "unicode": "e297",
+        "id": 1451,
+        "tags": [
+            "target",
+            "aim",
+            "crosshairs",
+            "reticle",
+            "scope",
+            "locate",
+            "focus"
+        ]
+    },
+    {
         "name": "checkbox-null",
         "ligatures": [],
         "aliases": [
