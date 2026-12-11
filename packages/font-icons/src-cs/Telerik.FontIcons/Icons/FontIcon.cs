@@ -664,6 +664,8 @@ namespace Telerik.FontIcons
         SquaresOverlappingPlus = 1446,
         SquaresPixelated = 1447,
         DataSlash = 1448,
+        ImageRemove = 1449,
+        SearchSlash = 1450,
         CheckboxNull = 227,
         ImageExport = 237,
         RoundCorners = 260,
