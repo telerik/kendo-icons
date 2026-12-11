@@ -11009,7 +11009,42 @@
             "slash",
             "database",
             "disabled",
-            "files-and-folders"
+            "files-and-folders",
+            "grid",
+            "no records"
+        ]
+    },
+    {
+        "name": "image-remove",
+        "ligatures": [],
+        "aliases": [],
+        "categories": [
+            "editing"
+        ],
+        "unicode": "e295",
+        "id": 1449,
+        "tags": [
+            "image",
+            "remove",
+            "editing"
+        ]
+    },
+    {
+        "name": "search-slash",
+        "ligatures": [],
+        "aliases": [],
+        "categories": [
+            "actions"
+        ],
+        "unicode": "e296",
+        "id": 1450,
+        "tags": [
+            "search",
+            "slash",
+            "no data",
+            "not found",
+            "adaptive dropdowns",
+            "actions"
         ]
     },
     {
