@@ -2773,6 +2773,14 @@
   content: "\e294";
 }
 
+.k-i-image-remove::before {
+  content: "\e295";
+}
+
+.k-i-search-slash::before {
+  content: "\e296";
+}
+
 .k-i-checkbox-null::before {
   content: "\e307";
 }
