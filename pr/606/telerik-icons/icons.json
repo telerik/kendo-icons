@@ -11015,14 +11015,67 @@
         ]
     },
     {
+        "name": "corners-in",
+        "ligatures": [],
+        "aliases": [],
+        "categories": [
+            "navigation"
+        ],
+        "unicode": "e295",
+        "id": 1449,
+        "tags": [
+            "collapse",
+            "exit-fullscreen",
+            "minimize",
+            "shrink"
+        ]
+    },
+    {
+        "name": "panorama",
+        "ligatures": [],
+        "aliases": [],
+        "categories": [
+            "images"
+        ],
+        "unicode": "e296",
+        "id": 1450,
+        "tags": [
+            "panoramic",
+            "landscape",
+            "wide",
+            "photography",
+            "picture",
+            "photo"
+        ]
+    },
+    {
+        "name": "crosshair",
+        "ligatures": [],
+        "aliases": [],
+        "categories": [
+            "misc"
+        ],
+        "unicode": "e297",
+        "id": 1451,
+        "tags": [
+            "target",
+            "aim",
+            "crosshairs",
+            "reticle",
+            "scope",
+            "locate",
+            "focus"
+        ]
+    },
+    {
         "name": "image-remove",
         "ligatures": [],
         "aliases": [],
         "categories": [
             "editing"
         ],
-        "unicode": "e295",
-        "id": 1449,
+        "unicode": "e298",
+        "id": 1452,
         "tags": [
             "image",
             "remove",
@@ -11036,8 +11089,8 @@
         "categories": [
             "actions"
         ],
-        "unicode": "e296",
-        "id": 1450,
+        "unicode": "e299",
+        "id": 1453,
         "tags": [
             "search",
             "slash",

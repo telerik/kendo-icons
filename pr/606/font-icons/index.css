@@ -2773,12 +2773,24 @@
   content: "\e294";
 }
 
-.k-i-image-remove::before {
+.k-i-corners-in::before {
   content: "\e295";
 }
 
-.k-i-search-slash::before {
+.k-i-panorama::before {
   content: "\e296";
+}
+
+.k-i-crosshair::before {
+  content: "\e297";
+}
+
+.k-i-image-remove::before {
+  content: "\e298";
+}
+
+.k-i-search-slash::before {
+  content: "\e299";
 }
 
 .k-i-checkbox-null::before {
