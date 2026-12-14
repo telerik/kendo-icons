@@ -2773,6 +2773,18 @@
   content: "\e294";
 }
 
+.k-i-corners-in::before {
+  content: "\e295";
+}
+
+.k-i-panorama::before {
+  content: "\e296";
+}
+
+.k-i-crosshair::before {
+  content: "\e297";
+}
+
 .k-i-checkbox-null::before {
   content: "\e307";
 }
