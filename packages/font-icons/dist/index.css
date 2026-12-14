@@ -2785,6 +2785,14 @@
   content: "\e297";
 }
 
+.k-i-image-remove::before {
+  content: "\e298";
+}
+
+.k-i-search-slash::before {
+  content: "\e299";
+}
+
 .k-i-checkbox-null::before {
   content: "\e307";
 }
