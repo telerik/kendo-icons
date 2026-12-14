@@ -664,6 +664,8 @@ export { dataSlashIcon } from './icons/data-slash';
 export { cornersInIcon } from './icons/corners-in';
 export { panoramaIcon } from './icons/panorama';
 export { crosshairIcon } from './icons/crosshair';
+export { imageRemoveIcon } from './icons/image-remove';
+export { searchSlashIcon } from './icons/search-slash';
 export { checkboxNullIcon } from './icons/checkbox-null';
 export { imageExportIcon } from './icons/image-export';
 export { roundCornersIcon } from './icons/round-corners';

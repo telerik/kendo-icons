@@ -667,6 +667,8 @@ namespace Telerik.SvgIcons
         public static ISvgIcon CornersIn => new CornersIn();
         public static ISvgIcon Panorama => new Panorama();
         public static ISvgIcon Crosshair => new Crosshair();
+        public static ISvgIcon ImageRemove => new ImageRemove();
+        public static ISvgIcon SearchSlash => new SearchSlash();
         public static ISvgIcon CheckboxNull => new CheckboxNull();
         public static ISvgIcon ImageExport => new ImageExport();
         public static ISvgIcon RoundCorners => new RoundCorners();

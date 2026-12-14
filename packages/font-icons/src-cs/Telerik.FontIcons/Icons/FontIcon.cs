@@ -667,6 +667,8 @@ namespace Telerik.FontIcons
         CornersIn = 1449,
         Panorama = 1450,
         Crosshair = 1451,
+        ImageRemove = 1452,
+        SearchSlash = 1453,
         CheckboxNull = 227,
         ImageExport = 237,
         RoundCorners = 260,
