@@ -7,6 +7,10 @@ on:
       - src/telerik-icons/icons.json
   workflow_dispatch:
 
+permissions:
+  contents: read
+  packages: read
+
 jobs:
   run-css-seeder:
     runs-on: ai-first-acr
