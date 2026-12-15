@@ -540,6 +540,8 @@ namespace Telerik.FontIcons
         CrosshairSolid = 865,
         PanoramaOutline = 866,
         PanoramaSolid = 867,
+        ImageRemove = 868,
+        SearchSlash = 869,
         Play = 205,
         Pause = 206,
         Stop = 207,

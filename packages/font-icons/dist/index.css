@@ -2613,6 +2613,14 @@
   content: "\e19b";
 }
 
+.k-i-image-remove::before {
+  content: "\e19c";
+}
+
+.k-i-search-slash::before {
+  content: "\e19d";
+}
+
 .k-i-play::before {
   content: "\e200";
 }
