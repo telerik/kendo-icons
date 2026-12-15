@@ -412,6 +412,8 @@ export { crosshairOutlineIcon } from './icons/crosshair-outline';
 export { crosshairSolidIcon } from './icons/crosshair-solid';
 export { panoramaOutlineIcon } from './icons/panorama-outline';
 export { panoramaSolidIcon } from './icons/panorama-solid';
+export { imageRemoveIcon } from './icons/image-remove';
+export { searchSlashIcon } from './icons/search-slash';
 export { playIcon } from './icons/play';
 export { pauseIcon } from './icons/pause';
 export { stopIcon } from './icons/stop';

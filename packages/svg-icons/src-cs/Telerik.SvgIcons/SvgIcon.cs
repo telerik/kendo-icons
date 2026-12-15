@@ -540,6 +540,8 @@ namespace Telerik.SvgIcons
         public static ISvgIcon CrosshairSolid => new CrosshairSolid();
         public static ISvgIcon PanoramaOutline => new PanoramaOutline();
         public static ISvgIcon PanoramaSolid => new PanoramaSolid();
+        public static ISvgIcon ImageRemove => new ImageRemove();
+        public static ISvgIcon SearchSlash => new SearchSlash();
         public static ISvgIcon Play => new Play();
         public static ISvgIcon Pause => new Pause();
         public static ISvgIcon Stop => new Stop();
