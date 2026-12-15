@@ -1,9 +1,13 @@
 const _ = require('lodash');
 
+// Escape backslashes first so an input `\` cannot neutralize the quote escape.
+const escapeSingleQuoted = value => value ? value.replace(/\\/g, '\\\\').replace(/'/g, "\\'") : '';
+const escapeDoubleQuoted = value => value ? value.replace(/\\/g, '\\\\').replace(/"/g, '\\"') : '';
+
 function svgTsTemplate( options ) {
     const { iconName, iconTsName, iconSvgContent, variants, tags, deprecated } = options;
 
-    const escapedContent = iconSvgContent ? iconSvgContent.replace(/'/g, "\\'") : '';
+    const escapedContent = escapeSingleQuoted(iconSvgContent);
 
     const lines = [
         `    name: '${iconName}'`,
@@ -13,14 +17,14 @@ function svgTsTemplate( options ) {
 
     if (variants && Object.keys(variants).length) {
         const variantEntries = Object.entries(variants).map(([ key, val ]) => {
-            const escapedVal = val ? val.replace(/'/g, "\\'") : '';
+            const escapedVal = escapeSingleQuoted(val);
             return `        '${key}': '${escapedVal}'`;
         }).join(',\n');
         lines.push(`    variants: {\n${variantEntries}\n    }`);
     }
 
     if (tags && tags.length) {
-        const tagsList = tags.map(t => `'${t.replace(/'/g, "\\'")}'`).join(', ');
+        const tagsList = tags.map(t => `'${escapeSingleQuoted(t)}'`).join(', ');
         lines.push(`    tags: [${tagsList}]`);
     }
 
@@ -70,7 +74,7 @@ function obsoleteAttribute( deprecated, replacementNameFormatter = replacement =
     const reason = deprecated.replacement
         ? `Use ${replacementNameFormatter(deprecated.replacement)} instead.`
         : 'This icon will be removed without a replacement.';
-    const message = `since v4. Will be removed in v5. ${reason}`.replace(/"/g, '\\"');
+    const message = escapeDoubleQuoted(`since v4. Will be removed in v5. ${reason}`);
 
     return `[System.Obsolete("${message}", false)]`;
 }
@@ -79,7 +83,7 @@ function svgCsTemplate( options ) {
     const { iconName, iconCsName, iconSvgContent, variants, deprecated } = options;
     const obsolete = obsoleteAttribute(deprecated, replacement => _.upperFirst( _.camelCase( replacement ) ));
 
-    const escapedContent = iconSvgContent ? iconSvgContent.replace(/"/g, '\\"') : '';
+    const escapedContent = escapeDoubleQuoted(iconSvgContent);
 
     const lines = [
         `            Name = "${iconName}";`,
@@ -89,7 +93,7 @@ function svgCsTemplate( options ) {
 
     if (variants && Object.keys(variants).length) {
         const variantEntries = Object.entries(variants).map(([ key, val ]) => {
-            const escapedVal = val ? val.replace(/"/g, '\\"') : '';
+            const escapedVal = escapeDoubleQuoted(val);
             return `                { "${key}", "${escapedVal}" }`;
         }).join(',\n');
         lines.push(`            Variants = new System.Collections.Generic.Dictionary<string, string>\n            {\n${variantEntries}\n            };`);

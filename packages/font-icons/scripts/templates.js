@@ -36,7 +36,8 @@ function obsoleteAttribute( deprecated ) {
     const reason = deprecated.replacement
         ? `Use ${_.upperFirst( _.camelCase( deprecated.replacement ) )} instead.`
         : 'This icon will be removed without a replacement.';
-    const message = `since v4. Will be removed in v5. ${reason}`.replace(/"/g, '\\"');
+    // Escape backslashes first so an input `\` cannot neutralize the quote escape.
+    const message = `since v4. Will be removed in v5. ${reason}`.replace(/\\/g, '\\\\').replace(/"/g, '\\"');
 
     return `[System.Obsolete("${message}", false)]`;
 }
