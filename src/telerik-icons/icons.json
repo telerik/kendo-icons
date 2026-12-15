@@ -4443,6 +4443,39 @@
         ]
     },
     {
+        "name": "image-remove",
+        "ligatures": [],
+        "aliases": [],
+        "categories": [
+            "editing"
+        ],
+        "unicode": "e19c",
+        "id": 868,
+        "tags": [
+            "image",
+            "remove",
+            "editing"
+        ]
+    },
+    {
+        "name": "search-slash",
+        "ligatures": [],
+        "aliases": [],
+        "categories": [
+            "actions"
+        ],
+        "unicode": "e19d",
+        "id": 869,
+        "tags": [
+            "search",
+            "slash",
+            "no data",
+            "not found",
+            "adaptive dropdowns",
+            "actions"
+        ]
+    },
+    {
         "name": "play",
         "ligatures": [],
         "aliases": [],
