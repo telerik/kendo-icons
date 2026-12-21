@@ -24,7 +24,7 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
 
       - name: 'Set Docker socket permissions'
         run: sudo chmod 666 /var/run/docker.sock
@@ -33,7 +33,7 @@ jobs:
         run: echo "JOB_NAME=css-seeder-job-$(date +%s)" >> $GITHUB_ENV
 
       - name: 'Login via Azure CLI'
-        uses: azure/login@v2
+        uses: azure/login@514eba5804f0f7e4d1ff10eb33856fe14bc5f3f2 # v2
         with:
           creds: ${{ secrets.PROD_AZURE_CREDENTIALS }}
 
@@ -76,7 +76,7 @@ jobs:
           cat /etc/hosts | tail -n 5
 
       - name: Setup kubectl
-        uses: azure/setup-kubectl@v4
+        uses: azure/setup-kubectl@776406bce94f63e41d621b960d78ee25c8b76ede # v4
 
       - name: Create Kubernetes Job with secrets
         run: |
