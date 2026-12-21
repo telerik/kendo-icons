@@ -3,6 +3,20 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [5.8.0](https://github.com/telerik/kendo-icons/compare/v5.7.0...v5.8.0) (2026-12-21)
+
+### Bug Fixes
+
+* correct SVG template escaping syntax ([fce7c3b](https://github.com/telerik/kendo-icons/commit/fce7c3b0e4bdba3706a8d7c7e87b276b65dec6a0))
+
+### Features
+
+* add corners-in, crosshair and panorama icons, update corners-out ([2e594e4](https://github.com/telerik/kendo-icons/commit/2e594e40c9efc325e66a21b41cedbfd5a937d789))
+* add image-remove and search-slash icons ([f0868f3](https://github.com/telerik/kendo-icons/commit/f0868f324a6e212c05ac69af856f219c48e5965a))
+* generate icons metadata ([0600ac4](https://github.com/telerik/kendo-icons/commit/0600ac45a2a1c93496297ab9d1d3188c52ad5f57))
+* generate icons metadata ([2b5b2b1](https://github.com/telerik/kendo-icons/commit/2b5b2b1a92488536bf758572aced16642bbac724))
+
+
 # [5.7.0](https://github.com/telerik/kendo-icons/compare/v5.6.0...v5.7.0) (2026-12-07)
 
 ### Bug Fixes
