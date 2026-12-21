@@ -1,8 +1,8 @@
 const _ = require('lodash');
 
 // Escape backslashes first so an input `\` cannot neutralize the quote escape.
-const escapeSingleQuoted = value => value ? value.replace(/\\/g, '\\\\').replace(/'/g, "\\'") : '';
-const escapeDoubleQuoted = value => value ? value.replace(/\\/g, '\\\\').replace(/"/g, '\\"') : '';
+const escapeSingleQuoted = value => (value ? value.replace(/\\/g, '\\\\').replace(/'/g, "\\'") : '');
+const escapeDoubleQuoted = value => (value ? value.replace(/\\/g, '\\\\').replace(/"/g, '\\"') : '');
 
 function svgTsTemplate( options ) {
     const { iconName, iconTsName, iconSvgContent, variants, tags, deprecated } = options;
