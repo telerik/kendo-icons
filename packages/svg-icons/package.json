@@ -28,8 +28,8 @@
     "access": "public"
   },
   "devDependencies": {
-    "rollup": "^4.68.8",
+    "rollup": "^5.2.1",
     "rollup-plugin-typescript2": "^0.37.0",
-    "typescript": "~7.0.2"
+    "typescript": "~7.1.2"
   }
 }
